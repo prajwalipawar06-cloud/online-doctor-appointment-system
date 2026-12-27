@@ -1,2 +1,2 @@
-# Application internals — never reachable over HTTP.
+# Local exports and logs — never reachable over HTTP.
 Require all denied
