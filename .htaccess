@@ -1,2 +1,2 @@
-# Local exports and logs — never reachable over HTTP.
+# View templates — never reachable over HTTP.
 Require all denied
